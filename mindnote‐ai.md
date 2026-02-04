@@ -7,3 +7,8 @@
 * URL: https://api.deepseek.com
 * 模型： deepseek-chat
 * max token: 8192   根据模型不同 可以设置不同的最大token数量，如果过小，响应可能会被截断，导致无法生成正确的json
+
+
+#千问
+
+未完待续
