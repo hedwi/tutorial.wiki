@@ -2,7 +2,6 @@
 
 https://platform.deepseek.com/usage 申请 api key,然后填入 app 中
 
-url: https://api.deepseek.com
 配置名称：deepseek
 API key: sn-xxxxxx  
 URL: https://api.deepseek.com
